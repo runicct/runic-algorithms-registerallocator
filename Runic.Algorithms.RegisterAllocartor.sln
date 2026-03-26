@@ -1,0 +1,74 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Runic.Algorithms.RegisterAllocator", "src\Runic.Algorithms.RegisterAllocator.csproj", "{04E79796-FAC4-4B87-8769-5E12E0B32F4D}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Build", "Build", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Net48", "Net48", "{FDEACC57-A2D9-4F2B-A2F2-CA90983944E9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Runic.Algorithms.RegisterAllocator.Net48", "build\net48\Runic.Algorithms.RegisterAllocator.Net48.csproj", "{13A1AEEE-F3A2-44C8-8F17-FE1B2435AF0C}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Net6", "Net6", "{BF7A64CD-2FB2-4298-AF7A-43A4EEACF2F0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Runic.Algorithms.RegisterAllocator.Net6", "build\net6\Runic.Algorithms.RegisterAllocator.Net6.csproj", "{53A71D19-2DBB-4834-8C7E-9949E8BAE8F1}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Net8", "Net8", "{60BA54E4-A6AE-476F-BAC7-A1AC8BE38DE5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Runic.Algorithms.RegisterAllocator.Net8", "build\net8\Runic.Algorithms.RegisterAllocator.Net8.csproj", "{B63627BF-43E6-4F77-8BAD-1AB790A24C3F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Nuget", "Nuget", "{EF7564EF-DD27-4E42-8FC5-CE5042810DB8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Runic.Algorithms.RegisterAllocator.Nuget", "build\nuget\Runic.Algorithms.RegisterAllocator.Nuget.csproj", "{0F34948A-414F-4640-BD36-E0B07E821A88}"
+	ProjectSection(ProjectDependencies) = postProject
+		{53A71D19-2DBB-4834-8C7E-9949E8BAE8F1} = {53A71D19-2DBB-4834-8C7E-9949E8BAE8F1}
+		{13A1AEEE-F3A2-44C8-8F17-FE1B2435AF0C} = {13A1AEEE-F3A2-44C8-8F17-FE1B2435AF0C}
+		{B63627BF-43E6-4F77-8BAD-1AB790A24C3F} = {B63627BF-43E6-4F77-8BAD-1AB790A24C3F}
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{04E79796-FAC4-4B87-8769-5E12E0B32F4D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{04E79796-FAC4-4B87-8769-5E12E0B32F4D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{04E79796-FAC4-4B87-8769-5E12E0B32F4D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{04E79796-FAC4-4B87-8769-5E12E0B32F4D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{13A1AEEE-F3A2-44C8-8F17-FE1B2435AF0C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{13A1AEEE-F3A2-44C8-8F17-FE1B2435AF0C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{13A1AEEE-F3A2-44C8-8F17-FE1B2435AF0C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{13A1AEEE-F3A2-44C8-8F17-FE1B2435AF0C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{53A71D19-2DBB-4834-8C7E-9949E8BAE8F1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{53A71D19-2DBB-4834-8C7E-9949E8BAE8F1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{53A71D19-2DBB-4834-8C7E-9949E8BAE8F1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{53A71D19-2DBB-4834-8C7E-9949E8BAE8F1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B63627BF-43E6-4F77-8BAD-1AB790A24C3F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B63627BF-43E6-4F77-8BAD-1AB790A24C3F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B63627BF-43E6-4F77-8BAD-1AB790A24C3F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B63627BF-43E6-4F77-8BAD-1AB790A24C3F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0F34948A-414F-4640-BD36-E0B07E821A88}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0F34948A-414F-4640-BD36-E0B07E821A88}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0F34948A-414F-4640-BD36-E0B07E821A88}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0F34948A-414F-4640-BD36-E0B07E821A88}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{FDEACC57-A2D9-4F2B-A2F2-CA90983944E9} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{13A1AEEE-F3A2-44C8-8F17-FE1B2435AF0C} = {FDEACC57-A2D9-4F2B-A2F2-CA90983944E9}
+		{BF7A64CD-2FB2-4298-AF7A-43A4EEACF2F0} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{53A71D19-2DBB-4834-8C7E-9949E8BAE8F1} = {BF7A64CD-2FB2-4298-AF7A-43A4EEACF2F0}
+		{60BA54E4-A6AE-476F-BAC7-A1AC8BE38DE5} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{B63627BF-43E6-4F77-8BAD-1AB790A24C3F} = {60BA54E4-A6AE-476F-BAC7-A1AC8BE38DE5}
+		{EF7564EF-DD27-4E42-8FC5-CE5042810DB8} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{0F34948A-414F-4640-BD36-E0B07E821A88} = {EF7564EF-DD27-4E42-8FC5-CE5042810DB8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {435260D8-B5E8-47DA-AD71-46C7F8491B00}
+	EndGlobalSection
+EndGlobal

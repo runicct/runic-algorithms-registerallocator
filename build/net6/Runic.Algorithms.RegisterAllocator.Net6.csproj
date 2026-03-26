@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>Runic.Algorithms.RegisterAllocator</AssemblyName>
+    <RootNamespace>Runic.Algorithms.RegisterAllocator</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="..\..\src\RegisterAllocator.cs">
+      <Link>RegisterAllocator.cs</Link>
+    </Compile>
+  </ItemGroup>
+</Project>
