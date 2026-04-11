@@ -29,8 +29,22 @@ namespace Runic.Algorithms
 {
     public abstract class RegisterAllocator
     {
-        public virtual uint NextRandomValue() { return 0; }
-        public virtual bool NextRandomBool() { return NextRandomValue() < uint.MaxValue / 2; }
+        /// <summary>
+        /// Override this method to pick a random starting node for the register allocation algorithm.
+        /// This can be used in combination with a Meta Heuristic to optimize the register allocation process
+        /// by trying different starting points.
+        /// </summary>
+        /// <returns>The index of the starting node.</returns>
+        public virtual uint PickStartingNode() { return 0; }
+        /// <summary>
+        /// Override this method to skip the reuse of a register for a specific source register.
+        /// This can be used to implement stochastic register allocation algorithms that try different
+        /// reuse strategies to optimize the register allocation process.
+        /// </summary>
+        /// <param name="sourceRegister"></param>
+        /// <param name="reuseRegister"></param>
+        /// <returns>true if reuse should be performed, false otherwise</returns>
+        public virtual bool ReuseRegister(uint sourceRegister, uint reuseRegister) { return true; }
 
         HashSet<uint> _registers = new HashSet<uint>();
         List<uint> _registersList = new List<uint>();
@@ -75,13 +89,13 @@ namespace Runic.Algorithms
                 }
             }
         }
-        uint PickColor(HashSet<uint> busyColors, HashSet<uint> usedColors, ref uint nextColor)
+        uint PickColor(uint node, HashSet<uint> busyColors, HashSet<uint> usedColors, ref uint nextColor)
         {
             foreach (uint usedColor in usedColors)
             {
                 if (!busyColors.Contains(usedColor))
                 {
-                    if (NextRandomBool())
+                    if (ReuseRegister(node, usedColor))
                     {
                         return usedColor;
                     }
@@ -104,14 +118,14 @@ namespace Runic.Algorithms
                     busyColors.Add(neighborColor);
                 }
             }
-            uint color = PickColor(busyColors, usedColors, ref nextColor);
+            uint color = PickColor(node, busyColors, usedColors, ref nextColor);
             colors.Add(node, color);
         }
         public Dictionary<uint, uint> AllocateRegisters()
         {
             lock (this)
             {
-                uint startingNode = (uint)(NextRandomValue() % (uint)_registersList.Count);
+                uint startingNode = (uint)(PickStartingNode() % (uint)_registersList.Count);
                 uint color = 0;
                 Dictionary<uint, uint> colors = new Dictionary<uint, uint>();
                 HashSet<uint> usedColors = new HashSet<uint>();
